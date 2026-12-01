@@ -2,11 +2,18 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,886 feeds** across **266 services** and **37 regions**.
+Currently tracking **5,904 feeds** across **270 services** and **37 regions**.
 
-_Last checked: 2026-11-30 UTC_
+_Last checked: 2026-12-01 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-01
+
+- Added service **AWS Amplify Gen 3** (Ireland, London, Mumbai, N. Virginia, Ohio, Oregon, Stockholm, Sydney, Tokyo)
+- Added service **AWS App Monetization** (Ohio)
+- Added service **AWS Assurance ** (Ireland, N. Virginia, Oregon, Sydney, Tokyo)
+- Added service **AWS Context** (Ireland, N. Virginia, Oregon)
 
 ## 2026-11-28
 
@@ -25,10 +32,6 @@ _Last checked: 2026-11-30 UTC_
 - Added **Multiple services** in US-East
 - Added **Multiple services** in US-West
 
-## 2026-11-20
-
-- Added service **AWS Abuse Signal API** (London, N. Virginia, Oregon)
-
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
 ## Files
@@ -44,13 +47,13 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | af-south-1 | Cape Town | 149 |
 | ap-east-1 | Hong Kong | 148 |
 | ap-east-2 | Taipei | 103 |
-| ap-northeast-1 | Tokyo | 215 |
+| ap-northeast-1 | Tokyo | 217 |
 | ap-northeast-2 | Seoul | 191 |
 | ap-northeast-3 | Osaka | 139 |
-| ap-south-1 | Mumbai | 190 |
+| ap-south-1 | Mumbai | 191 |
 | ap-south-2 | Hyderabad | 130 |
 | ap-southeast-1 | Singapore | 209 |
-| ap-southeast-2 | Sydney | 219 |
+| ap-southeast-2 | Sydney | 221 |
 | ap-southeast-3 | Jakarta | 130 |
 | ap-southeast-4 | Melbourne | 123 |
 | ap-southeast-5 | Malaysia | 130 |
@@ -60,11 +63,11 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | ca-west-1 | Calgary | 117 |
 | eu-central-1 | Frankfurt | 216 |
 | eu-central-2 | Zurich | 132 |
-| eu-north-1 | Stockholm | 173 |
+| eu-north-1 | Stockholm | 174 |
 | eu-south-1 | Milan | 146 |
 | eu-south-2 | Spain | 145 |
-| eu-west-1 | Ireland | 227 |
-| eu-west-2 | London | 208 |
+| eu-west-1 | Ireland | 230 |
+| eu-west-2 | London | 209 |
 | eu-west-3 | Paris | 171 |
 | global | global | 25 |
 | il-central-1 | Tel Aviv | 135 |
@@ -72,14 +75,14 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | me-south-1 | Bahrain | 145 |
 | mx-central-1 | Mexico-Central | 108 |
 | sa-east-1 | Sao Paulo | 170 |
-| us-east-1 | N. Virginia | 236 |
-| us-east-2 | Ohio | 204 |
+| us-east-1 | N. Virginia | 239 |
+| us-east-2 | Ohio | 206 |
 | us-gov-east-1 | US-East | 147 |
 | us-gov-west-1 | US-West | 170 |
 | us-west-1 | N. California | 161 |
-| us-west-2 | Oregon | 230 |
+| us-west-2 | Oregon | 233 |
 
-## Services (266)
+## Services (270)
 
 | Service | Region Count |
 |---------|-------------|
@@ -89,7 +92,9 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Agent Registry | 10 |
 | AWS Amplify | 20 |
 | AWS Amplify Admin | 19 |
+| AWS Amplify Gen 3 | 9 |
 | AWS App Mesh | 25 |
+| AWS App Monetization | 1 |
 | AWS App Runner | 11 |
 | AWS App Studio | 2 |
 | AWS AppConfig | 36 |
@@ -97,6 +102,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS AppSync | 31 |
 | AWS Application Discovery Service | 7 |
 | AWS Application Migration Service | 36 |
+| AWS Assurance  | 5 |
 | AWS Audit Manager | 12 |
 | AWS B2B Data Interchange | 9 |
 | AWS Backup | 36 |
@@ -121,6 +127,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Compute Optimizer | 30 |
 | AWS Config | 36 |
 | AWS Console Mobile App | 29 |
+| AWS Context | 3 |
 | AWS Control Tower | 36 |
 | AWS Data Exchange | 11 |
 | AWS Data Pipeline | 5 |

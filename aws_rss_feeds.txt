@@ -132,6 +132,15 @@ https://status.aws.amazon.com/rss/amplifyadmin-us-east-1.rss
 https://status.aws.amazon.com/rss/amplifyadmin-us-east-2.rss
 https://status.aws.amazon.com/rss/amplifyadmin-us-west-1.rss
 https://status.aws.amazon.com/rss/amplifyadmin-us-west-2.rss
+https://status.aws.amazon.com/rss/amplifygen3-ap-northeast-1.rss
+https://status.aws.amazon.com/rss/amplifygen3-ap-south-1.rss
+https://status.aws.amazon.com/rss/amplifygen3-ap-southeast-2.rss
+https://status.aws.amazon.com/rss/amplifygen3-eu-north-1.rss
+https://status.aws.amazon.com/rss/amplifygen3-eu-west-1.rss
+https://status.aws.amazon.com/rss/amplifygen3-eu-west-2.rss
+https://status.aws.amazon.com/rss/amplifygen3-us-east-1.rss
+https://status.aws.amazon.com/rss/amplifygen3-us-east-2.rss
+https://status.aws.amazon.com/rss/amplifygen3-us-west-2.rss
 https://status.aws.amazon.com/rss/apigateway-af-south-1.rss
 https://status.aws.amazon.com/rss/apigateway-ap-east-1.rss
 https://status.aws.amazon.com/rss/apigateway-ap-east-2.rss
@@ -289,6 +298,7 @@ https://status.aws.amazon.com/rss/appmesh-us-east-1.rss
 https://status.aws.amazon.com/rss/appmesh-us-east-2.rss
 https://status.aws.amazon.com/rss/appmesh-us-west-1.rss
 https://status.aws.amazon.com/rss/appmesh-us-west-2.rss
+https://status.aws.amazon.com/rss/appmonetization-us-east-2.rss
 https://status.aws.amazon.com/rss/apprunner-ap-northeast-1.rss
 https://status.aws.amazon.com/rss/apprunner-ap-south-1.rss
 https://status.aws.amazon.com/rss/apprunner-ap-southeast-1.rss
@@ -396,6 +406,11 @@ https://status.aws.amazon.com/rss/aps-us-east-2.rss
 https://status.aws.amazon.com/rss/aps-us-gov-east-1.rss
 https://status.aws.amazon.com/rss/aps-us-gov-west-1.rss
 https://status.aws.amazon.com/rss/aps-us-west-2.rss
+https://status.aws.amazon.com/rss/assurance-ap-northeast-1.rss
+https://status.aws.amazon.com/rss/assurance-ap-southeast-2.rss
+https://status.aws.amazon.com/rss/assurance-eu-west-1.rss
+https://status.aws.amazon.com/rss/assurance-us-east-1.rss
+https://status.aws.amazon.com/rss/assurance-us-west-2.rss
 https://status.aws.amazon.com/rss/athena-af-south-1.rss
 https://status.aws.amazon.com/rss/athena-ap-east-1.rss
 https://status.aws.amazon.com/rss/athena-ap-east-2.rss
@@ -1458,6 +1473,9 @@ https://status.aws.amazon.com/rss/consolemobileapp-us-east-1.rss
 https://status.aws.amazon.com/rss/consolemobileapp-us-east-2.rss
 https://status.aws.amazon.com/rss/consolemobileapp-us-west-1.rss
 https://status.aws.amazon.com/rss/consolemobileapp-us-west-2.rss
+https://status.aws.amazon.com/rss/context-eu-west-1.rss
+https://status.aws.amazon.com/rss/context-us-east-1.rss
+https://status.aws.amazon.com/rss/context-us-west-2.rss
 https://status.aws.amazon.com/rss/controlcatalog-af-south-1.rss
 https://status.aws.amazon.com/rss/controlcatalog-ap-east-1.rss
 https://status.aws.amazon.com/rss/controlcatalog-ap-east-2.rss

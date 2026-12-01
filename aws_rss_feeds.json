@@ -65,6 +65,17 @@
     "Sydney": "https://status.aws.amazon.com/rss/amplifyadmin-ap-southeast-2.rss",
     "Tokyo": "https://status.aws.amazon.com/rss/amplifyadmin-ap-northeast-1.rss"
   },
+  "AWS Amplify Gen 3": {
+    "Ireland": "https://status.aws.amazon.com/rss/amplifygen3-eu-west-1.rss",
+    "London": "https://status.aws.amazon.com/rss/amplifygen3-eu-west-2.rss",
+    "Mumbai": "https://status.aws.amazon.com/rss/amplifygen3-ap-south-1.rss",
+    "N. Virginia": "https://status.aws.amazon.com/rss/amplifygen3-us-east-1.rss",
+    "Ohio": "https://status.aws.amazon.com/rss/amplifygen3-us-east-2.rss",
+    "Oregon": "https://status.aws.amazon.com/rss/amplifygen3-us-west-2.rss",
+    "Stockholm": "https://status.aws.amazon.com/rss/amplifygen3-eu-north-1.rss",
+    "Sydney": "https://status.aws.amazon.com/rss/amplifygen3-ap-southeast-2.rss",
+    "Tokyo": "https://status.aws.amazon.com/rss/amplifygen3-ap-northeast-1.rss"
+  },
   "AWS App Mesh": {
     "Bahrain": "https://status.aws.amazon.com/rss/appmesh-me-south-1.rss",
     "Canada-Central": "https://status.aws.amazon.com/rss/appmesh-ca-central-1.rss",
@@ -91,6 +102,9 @@
     "Tel Aviv": "https://status.aws.amazon.com/rss/appmesh-il-central-1.rss",
     "Tokyo": "https://status.aws.amazon.com/rss/appmesh-ap-northeast-1.rss",
     "Zurich": "https://status.aws.amazon.com/rss/appmesh-eu-central-2.rss"
+  },
+  "AWS App Monetization": {
+    "Ohio": "https://status.aws.amazon.com/rss/appmonetization-us-east-2.rss"
   },
   "AWS App Runner": {
     "Frankfurt": "https://status.aws.amazon.com/rss/apprunner-eu-central-1.rss",
@@ -231,6 +245,13 @@
     "US-East": "https://status.aws.amazon.com/rss/mgn-us-gov-east-1.rss",
     "US-West": "https://status.aws.amazon.com/rss/mgn-us-gov-west-1.rss",
     "Zurich": "https://status.aws.amazon.com/rss/mgn-eu-central-2.rss"
+  },
+  "AWS Assurance ": {
+    "Ireland": "https://status.aws.amazon.com/rss/assurance-eu-west-1.rss",
+    "N. Virginia": "https://status.aws.amazon.com/rss/assurance-us-east-1.rss",
+    "Oregon": "https://status.aws.amazon.com/rss/assurance-us-west-2.rss",
+    "Sydney": "https://status.aws.amazon.com/rss/assurance-ap-southeast-2.rss",
+    "Tokyo": "https://status.aws.amazon.com/rss/assurance-ap-northeast-1.rss"
   },
   "AWS Audit Manager": {
     "Canada-Central": "https://status.aws.amazon.com/rss/auditmanager-ca-central-1.rss",
@@ -893,6 +914,11 @@
     "Tokyo": "https://status.aws.amazon.com/rss/consolemobileapp-ap-northeast-1.rss",
     "UAE": "https://status.aws.amazon.com/rss/consolemobileapp-me-central-1.rss",
     "Zurich": "https://status.aws.amazon.com/rss/consolemobileapp-eu-central-2.rss"
+  },
+  "AWS Context": {
+    "Ireland": "https://status.aws.amazon.com/rss/context-eu-west-1.rss",
+    "N. Virginia": "https://status.aws.amazon.com/rss/context-us-east-1.rss",
+    "Oregon": "https://status.aws.amazon.com/rss/context-us-west-2.rss"
   },
   "AWS Control Tower": {
     "Bahrain": "https://status.aws.amazon.com/rss/controltower-me-south-1.rss",

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01
+
+- Added service **AWS Amplify Gen 3** (Ireland, London, Mumbai, N. Virginia, Ohio, Oregon, Stockholm, Sydney, Tokyo)
+- Added service **AWS App Monetization** (Ohio)
+- Added service **AWS Assurance ** (Ireland, N. Virginia, Oregon, Sydney, Tokyo)
+- Added service **AWS Context** (Ireland, N. Virginia, Oregon)
+
 ## 2026-11-28
 
 - Removed service **AWS DeepRacer**
