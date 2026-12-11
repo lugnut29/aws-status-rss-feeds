@@ -2,11 +2,32 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,949 feeds** across **269 services** and **38 regions**.
+Currently tracking **5,967 feeds** across **269 services** and **38 regions**.
 
-_Last checked: 2026-12-10 UTC_
+_Last checked: 2026-12-11 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-11
+
+- Added **AWS Backup** in Chile
+- Added **AWS CodeDeploy** in Chile
+- Added **AWS Elastic Disaster Recovery** in Chile
+- Added **AWS Internet Connectivity** in Chile
+- Added **AWS NAT Gateway** in Chile
+- Added **AWS Resource Explorer** in Chile
+- Added **AWS Resource Groups** in Chile
+- Added **AWS Resource Groups Tagging API** in Chile
+- Added **AWS Security Token Service** in Chile
+- Added **AWS Storage Gateway** in Chile
+- Added **AWS VPCE PrivateLink** in Chile
+- Added **Amazon CloudWatch Synthetics** in Chile
+- Added **Amazon Data Lifecycle Manager** in Chile
+- Added **Amazon EC2 Instance Connect** in Chile
+- Added **Amazon Elastic File System** in Chile
+- Added **Amazon EventBridge Scheduler** in Chile
+- Added **Amazon Virtual Private Cloud** in Chile
+- Added **EC2 Serial Console** in Chile
 
 ## 2026-12-10
 
@@ -75,10 +96,6 @@ _Last checked: 2026-12-10 UTC_
 
 - Added **AWS MCP Server** in Canada-Central
 
-## 2026-11-26
-
-- Removed service **Amazon One Enterprise**
-
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
 ## Files
@@ -122,7 +139,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | me-south-1 | Bahrain | 145 |
 | mx-central-1 | Mexico-Central | 108 |
 | sa-east-1 | Sao Paulo | 170 |
-| sa-west-1 | Chile | 48 |
+| sa-west-1 | Chile | 66 |
 | us-east-1 | N. Virginia | 238 |
 | us-east-2 | Ohio | 206 |
 | us-gov-east-1 | US-East | 147 |
@@ -153,7 +170,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Assurance  | 5 |
 | AWS Audit Manager | 12 |
 | AWS B2B Data Interchange | 9 |
-| AWS Backup | 36 |
+| AWS Backup | 37 |
 | AWS Batch | 37 |
 | AWS Billing Console | 1 |
 | AWS Certificate Manager | 37 |
@@ -170,7 +187,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS CodeArtifact | 13 |
 | AWS CodeBuild | 33 |
 | AWS CodeCommit | 27 |
-| AWS CodeDeploy | 36 |
+| AWS CodeDeploy | 37 |
 | AWS CodePipeline | 32 |
 | AWS Compute Optimizer | 30 |
 | AWS Config | 37 |
@@ -187,7 +204,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Direct Connect | 37 |
 | AWS Directory Service | 36 |
 | AWS Elastic Beanstalk | 34 |
-| AWS Elastic Disaster Recovery | 36 |
+| AWS Elastic Disaster Recovery | 37 |
 | AWS Elastic VMWare Service | 26 |
 | AWS Elemental | 24 |
 | AWS End User Messaging | 33 |
@@ -207,7 +224,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Identity and Access Management | 3 |
 | AWS Identity and Access Management Roles Anywhere | 36 |
 | AWS Import/Export | 3 |
-| AWS Internet Connectivity | 36 |
+| AWS Internet Connectivity | 37 |
 | AWS IoT Core | 25 |
 | AWS IoT Device Defender | 22 |
 | AWS IoT Device Management | 25 |
@@ -228,7 +245,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Migration Hub Journeys | 3 |
 | AWS Migration Hub Orchestrator | 7 |
 | AWS Migration Hub Strategy Recommendations | 7 |
-| AWS NAT Gateway | 36 |
+| AWS NAT Gateway | 37 |
 | AWS Network Firewall | 36 |
 | AWS Organizations | 3 |
 | AWS Outposts | 28 |
@@ -244,14 +261,14 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS RTB Fabric | 6 |
 | AWS Resilience Hub | 22 |
 | AWS Resource Access Manager | 37 |
-| AWS Resource Explorer | 36 |
-| AWS Resource Groups | 36 |
-| AWS Resource Groups Tagging API | 36 |
+| AWS Resource Explorer | 37 |
+| AWS Resource Groups | 37 |
+| AWS Resource Groups Tagging API | 37 |
 | AWS Secrets Manager | 37 |
 | AWS Security Agent | 12 |
 | AWS Security Hub | 36 |
 | AWS Security Incident Response | 25 |
-| AWS Security Token Service | 36 |
+| AWS Security Token Service | 37 |
 | AWS Serverless Application Repository | 20 |
 | AWS Service Catalog | 32 |
 | AWS Service Quotas | 37 |
@@ -259,7 +276,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Sign-In | 37 |
 | AWS Site-to-Site VPN | 37 |
 | AWS Step Functions | 37 |
-| AWS Storage Gateway | 36 |
+| AWS Storage Gateway | 37 |
 | AWS Support API | 3 |
 | AWS Support Center | 2 |
 | AWS Sustainability | 1 |
@@ -270,7 +287,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Transit Gateway | 37 |
 | AWS Trusted Advisor | 3 |
 | AWS User Notifications | 1 |
-| AWS VPCE PrivateLink | 36 |
+| AWS VPCE PrivateLink | 37 |
 | AWS Verified Access | 20 |
 | AWS WAF | 36 |
 | AWS Well-Architected Tool | 20 |
@@ -293,7 +310,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | Amazon CloudWatch Evidently | 9 |
 | Amazon CloudWatch Internet Monitor | 27 |
 | Amazon CloudWatch RUM | 34 |
-| Amazon CloudWatch Synthetics | 36 |
+| Amazon CloudWatch Synthetics | 37 |
 | Amazon CodeCatalyst | 2 |
 | Amazon CodeGuru Profiler | 10 |
 | Amazon CodeGuru Reviewer | 10 |
@@ -303,25 +320,25 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | Amazon Connect | 11 |
 | Amazon Connect Health | 3 |
 | Amazon Data Firehose | 36 |
-| Amazon Data Lifecycle Manager | 36 |
+| Amazon Data Lifecycle Manager | 37 |
 | Amazon DataZone | 21 |
 | Amazon Detective | 23 |
 | Amazon DevOps Guru | 16 |
 | Amazon DocumentDB | 34 |
 | Amazon DynamoDB | 37 |
-| Amazon EC2 Instance Connect | 36 |
+| Amazon EC2 Instance Connect | 37 |
 | Amazon EMR Serverless | 36 |
 | Amazon ElastiCache | 37 |
 | Amazon Elastic Compute Cloud | 37 |
 | Amazon Elastic Container Registry | 37 |
 | Amazon Elastic Container Registry Public | 1 |
 | Amazon Elastic Container Service | 37 |
-| Amazon Elastic File System | 36 |
+| Amazon Elastic File System | 37 |
 | Amazon Elastic Kubernetes Service | 37 |
 | Amazon Elastic Load Balancing | 37 |
 | Amazon Elastic MapReduce | 37 |
 | Amazon EventBridge | 37 |
-| Amazon EventBridge Scheduler | 36 |
+| Amazon EventBridge Scheduler | 37 |
 | Amazon FSx | 36 |
 | Amazon FinSpace | 10 |
 | Amazon Forecast | 10 |
@@ -384,7 +401,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | Amazon VPC IP Address Manager | 36 |
 | Amazon VPC Lattice | 30 |
 | Amazon Verified Permissions | 36 |
-| Amazon Virtual Private Cloud | 36 |
+| Amazon Virtual Private Cloud | 37 |
 | Amazon WorkMail | 3 |
 | Amazon WorkSpaces | 19 |
 | Amazon WorkSpaces Applications | 23 |
@@ -394,7 +411,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | Bedrock AgentCore | 22 |
 | Control Catalog | 36 |
 | EC2 Image Builder | 37 |
-| EC2 Serial Console | 36 |
+| EC2 Serial Console | 37 |
 | Infrastructure Performance | 27 |
 | Kiro | 1 |
 | Multiple services | 37 |

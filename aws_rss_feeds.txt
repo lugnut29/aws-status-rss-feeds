@@ -684,6 +684,7 @@ https://status.aws.amazon.com/rss/backup-me-central-1.rss
 https://status.aws.amazon.com/rss/backup-me-south-1.rss
 https://status.aws.amazon.com/rss/backup-mx-central-1.rss
 https://status.aws.amazon.com/rss/backup-sa-east-1.rss
+https://status.aws.amazon.com/rss/backup-sa-west-1.rss
 https://status.aws.amazon.com/rss/backup-us-east-1.rss
 https://status.aws.amazon.com/rss/backup-us-east-2.rss
 https://status.aws.amazon.com/rss/backup-us-gov-east-1.rss
@@ -1150,6 +1151,7 @@ https://status.aws.amazon.com/rss/cloudwatchsynthetics-me-central-1.rss
 https://status.aws.amazon.com/rss/cloudwatchsynthetics-me-south-1.rss
 https://status.aws.amazon.com/rss/cloudwatchsynthetics-mx-central-1.rss
 https://status.aws.amazon.com/rss/cloudwatchsynthetics-sa-east-1.rss
+https://status.aws.amazon.com/rss/cloudwatchsynthetics-sa-west-1.rss
 https://status.aws.amazon.com/rss/cloudwatchsynthetics-us-east-1.rss
 https://status.aws.amazon.com/rss/cloudwatchsynthetics-us-east-2.rss
 https://status.aws.amazon.com/rss/cloudwatchsynthetics-us-gov-east-1.rss
@@ -1261,6 +1263,7 @@ https://status.aws.amazon.com/rss/codedeploy-me-central-1.rss
 https://status.aws.amazon.com/rss/codedeploy-me-south-1.rss
 https://status.aws.amazon.com/rss/codedeploy-mx-central-1.rss
 https://status.aws.amazon.com/rss/codedeploy-sa-east-1.rss
+https://status.aws.amazon.com/rss/codedeploy-sa-west-1.rss
 https://status.aws.amazon.com/rss/codedeploy-us-east-1.rss
 https://status.aws.amazon.com/rss/codedeploy-us-east-2.rss
 https://status.aws.amazon.com/rss/codedeploy-us-gov-east-1.rss
@@ -1801,6 +1804,7 @@ https://status.aws.amazon.com/rss/dlm-me-central-1.rss
 https://status.aws.amazon.com/rss/dlm-me-south-1.rss
 https://status.aws.amazon.com/rss/dlm-mx-central-1.rss
 https://status.aws.amazon.com/rss/dlm-sa-east-1.rss
+https://status.aws.amazon.com/rss/dlm-sa-west-1.rss
 https://status.aws.amazon.com/rss/dlm-us-east-1.rss
 https://status.aws.amazon.com/rss/dlm-us-east-2.rss
 https://status.aws.amazon.com/rss/dlm-us-gov-east-1.rss
@@ -1908,6 +1912,7 @@ https://status.aws.amazon.com/rss/drs-me-central-1.rss
 https://status.aws.amazon.com/rss/drs-me-south-1.rss
 https://status.aws.amazon.com/rss/drs-mx-central-1.rss
 https://status.aws.amazon.com/rss/drs-sa-east-1.rss
+https://status.aws.amazon.com/rss/drs-sa-west-1.rss
 https://status.aws.amazon.com/rss/drs-us-east-1.rss
 https://status.aws.amazon.com/rss/drs-us-east-2.rss
 https://status.aws.amazon.com/rss/drs-us-gov-east-1.rss
@@ -2038,6 +2043,7 @@ https://status.aws.amazon.com/rss/ec2serialconsole-me-central-1.rss
 https://status.aws.amazon.com/rss/ec2serialconsole-me-south-1.rss
 https://status.aws.amazon.com/rss/ec2serialconsole-mx-central-1.rss
 https://status.aws.amazon.com/rss/ec2serialconsole-sa-east-1.rss
+https://status.aws.amazon.com/rss/ec2serialconsole-sa-west-1.rss
 https://status.aws.amazon.com/rss/ec2serialconsole-us-east-1.rss
 https://status.aws.amazon.com/rss/ec2serialconsole-us-east-2.rss
 https://status.aws.amazon.com/rss/ec2serialconsole-us-gov-east-1.rss
@@ -2293,6 +2299,7 @@ https://status.aws.amazon.com/rss/elasticfilesystem-me-central-1.rss
 https://status.aws.amazon.com/rss/elasticfilesystem-me-south-1.rss
 https://status.aws.amazon.com/rss/elasticfilesystem-mx-central-1.rss
 https://status.aws.amazon.com/rss/elasticfilesystem-sa-east-1.rss
+https://status.aws.amazon.com/rss/elasticfilesystem-sa-west-1.rss
 https://status.aws.amazon.com/rss/elasticfilesystem-us-east-1.rss
 https://status.aws.amazon.com/rss/elasticfilesystem-us-east-2.rss
 https://status.aws.amazon.com/rss/elasticfilesystem-us-gov-east-1.rss
@@ -3180,6 +3187,7 @@ https://status.aws.amazon.com/rss/internetconnectivity-me-central-1.rss
 https://status.aws.amazon.com/rss/internetconnectivity-me-south-1.rss
 https://status.aws.amazon.com/rss/internetconnectivity-mx-central-1.rss
 https://status.aws.amazon.com/rss/internetconnectivity-sa-east-1.rss
+https://status.aws.amazon.com/rss/internetconnectivity-sa-west-1.rss
 https://status.aws.amazon.com/rss/internetconnectivity-us-east-1.rss
 https://status.aws.amazon.com/rss/internetconnectivity-us-east-2.rss
 https://status.aws.amazon.com/rss/internetconnectivity-us-gov-east-1.rss
@@ -3730,6 +3738,7 @@ https://status.aws.amazon.com/rss/managedssh-me-central-1.rss
 https://status.aws.amazon.com/rss/managedssh-me-south-1.rss
 https://status.aws.amazon.com/rss/managedssh-mx-central-1.rss
 https://status.aws.amazon.com/rss/managedssh-sa-east-1.rss
+https://status.aws.amazon.com/rss/managedssh-sa-west-1.rss
 https://status.aws.amazon.com/rss/managedssh-us-east-1.rss
 https://status.aws.amazon.com/rss/managedssh-us-east-2.rss
 https://status.aws.amazon.com/rss/managedssh-us-gov-east-1.rss
@@ -3929,6 +3938,7 @@ https://status.aws.amazon.com/rss/natgateway-me-central-1.rss
 https://status.aws.amazon.com/rss/natgateway-me-south-1.rss
 https://status.aws.amazon.com/rss/natgateway-mx-central-1.rss
 https://status.aws.amazon.com/rss/natgateway-sa-east-1.rss
+https://status.aws.amazon.com/rss/natgateway-sa-west-1.rss
 https://status.aws.amazon.com/rss/natgateway-us-east-1.rss
 https://status.aws.amazon.com/rss/natgateway-us-east-2.rss
 https://status.aws.amazon.com/rss/natgateway-us-gov-east-1.rss
@@ -4253,6 +4263,7 @@ https://status.aws.amazon.com/rss/privatelink-me-central-1.rss
 https://status.aws.amazon.com/rss/privatelink-me-south-1.rss
 https://status.aws.amazon.com/rss/privatelink-mx-central-1.rss
 https://status.aws.amazon.com/rss/privatelink-sa-east-1.rss
+https://status.aws.amazon.com/rss/privatelink-sa-west-1.rss
 https://status.aws.amazon.com/rss/privatelink-us-east-1.rss
 https://status.aws.amazon.com/rss/privatelink-us-east-2.rss
 https://status.aws.amazon.com/rss/privatelink-us-gov-east-1.rss
@@ -4510,6 +4521,7 @@ https://status.aws.amazon.com/rss/resourceexplorer-me-central-1.rss
 https://status.aws.amazon.com/rss/resourceexplorer-me-south-1.rss
 https://status.aws.amazon.com/rss/resourceexplorer-mx-central-1.rss
 https://status.aws.amazon.com/rss/resourceexplorer-sa-east-1.rss
+https://status.aws.amazon.com/rss/resourceexplorer-sa-west-1.rss
 https://status.aws.amazon.com/rss/resourceexplorer-us-east-1.rss
 https://status.aws.amazon.com/rss/resourceexplorer-us-east-2.rss
 https://status.aws.amazon.com/rss/resourceexplorer-us-gov-east-1.rss
@@ -4546,6 +4558,7 @@ https://status.aws.amazon.com/rss/resourcegroups-me-central-1.rss
 https://status.aws.amazon.com/rss/resourcegroups-me-south-1.rss
 https://status.aws.amazon.com/rss/resourcegroups-mx-central-1.rss
 https://status.aws.amazon.com/rss/resourcegroups-sa-east-1.rss
+https://status.aws.amazon.com/rss/resourcegroups-sa-west-1.rss
 https://status.aws.amazon.com/rss/resourcegroups-us-east-1.rss
 https://status.aws.amazon.com/rss/resourcegroups-us-east-2.rss
 https://status.aws.amazon.com/rss/resourcegroups-us-gov-east-1.rss
@@ -4582,6 +4595,7 @@ https://status.aws.amazon.com/rss/resourcegroupstaggingapi-me-central-1.rss
 https://status.aws.amazon.com/rss/resourcegroupstaggingapi-me-south-1.rss
 https://status.aws.amazon.com/rss/resourcegroupstaggingapi-mx-central-1.rss
 https://status.aws.amazon.com/rss/resourcegroupstaggingapi-sa-east-1.rss
+https://status.aws.amazon.com/rss/resourcegroupstaggingapi-sa-west-1.rss
 https://status.aws.amazon.com/rss/resourcegroupstaggingapi-us-east-1.rss
 https://status.aws.amazon.com/rss/resourcegroupstaggingapi-us-east-2.rss
 https://status.aws.amazon.com/rss/resourcegroupstaggingapi-us-gov-east-1.rss
@@ -4856,6 +4870,7 @@ https://status.aws.amazon.com/rss/scheduler-me-central-1.rss
 https://status.aws.amazon.com/rss/scheduler-me-south-1.rss
 https://status.aws.amazon.com/rss/scheduler-mx-central-1.rss
 https://status.aws.amazon.com/rss/scheduler-sa-east-1.rss
+https://status.aws.amazon.com/rss/scheduler-sa-west-1.rss
 https://status.aws.amazon.com/rss/scheduler-us-east-1.rss
 https://status.aws.amazon.com/rss/scheduler-us-east-2.rss
 https://status.aws.amazon.com/rss/scheduler-us-gov-east-1.rss
@@ -5368,6 +5383,7 @@ https://status.aws.amazon.com/rss/storagegateway-me-central-1.rss
 https://status.aws.amazon.com/rss/storagegateway-me-south-1.rss
 https://status.aws.amazon.com/rss/storagegateway-mx-central-1.rss
 https://status.aws.amazon.com/rss/storagegateway-sa-east-1.rss
+https://status.aws.amazon.com/rss/storagegateway-sa-west-1.rss
 https://status.aws.amazon.com/rss/storagegateway-us-east-1.rss
 https://status.aws.amazon.com/rss/storagegateway-us-east-2.rss
 https://status.aws.amazon.com/rss/storagegateway-us-gov-east-1.rss
@@ -5404,6 +5420,7 @@ https://status.aws.amazon.com/rss/sts-me-central-1.rss
 https://status.aws.amazon.com/rss/sts-me-south-1.rss
 https://status.aws.amazon.com/rss/sts-mx-central-1.rss
 https://status.aws.amazon.com/rss/sts-sa-east-1.rss
+https://status.aws.amazon.com/rss/sts-sa-west-1.rss
 https://status.aws.amazon.com/rss/sts-us-east-1.rss
 https://status.aws.amazon.com/rss/sts-us-east-2.rss
 https://status.aws.amazon.com/rss/sts-us-gov-east-1.rss
@@ -5774,6 +5791,7 @@ https://status.aws.amazon.com/rss/vpc-me-central-1.rss
 https://status.aws.amazon.com/rss/vpc-me-south-1.rss
 https://status.aws.amazon.com/rss/vpc-mx-central-1.rss
 https://status.aws.amazon.com/rss/vpc-sa-east-1.rss
+https://status.aws.amazon.com/rss/vpc-sa-west-1.rss
 https://status.aws.amazon.com/rss/vpc-us-east-1.rss
 https://status.aws.amazon.com/rss/vpc-us-east-2.rss
 https://status.aws.amazon.com/rss/vpc-us-gov-east-1.rss

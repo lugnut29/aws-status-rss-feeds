@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-11
+
+- Added **AWS Backup** in Chile
+- Added **AWS CodeDeploy** in Chile
+- Added **AWS Elastic Disaster Recovery** in Chile
+- Added **AWS Internet Connectivity** in Chile
+- Added **AWS NAT Gateway** in Chile
+- Added **AWS Resource Explorer** in Chile
+- Added **AWS Resource Groups** in Chile
+- Added **AWS Resource Groups Tagging API** in Chile
+- Added **AWS Security Token Service** in Chile
+- Added **AWS Storage Gateway** in Chile
+- Added **AWS VPCE PrivateLink** in Chile
+- Added **Amazon CloudWatch Synthetics** in Chile
+- Added **Amazon Data Lifecycle Manager** in Chile
+- Added **Amazon EC2 Instance Connect** in Chile
+- Added **Amazon Elastic File System** in Chile
+- Added **Amazon EventBridge Scheduler** in Chile
+- Added **Amazon Virtual Private Cloud** in Chile
+- Added **EC2 Serial Console** in Chile
+
 ## 2026-12-10
 
 - Added **AWS AppConfig** in Chile
