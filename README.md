@@ -2,11 +2,15 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,967 feeds** across **269 services** and **38 regions**.
+Currently tracking **5,969 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-11 UTC_
+_Last checked: 2026-12-12 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-12
+
+- Added service **AWS Artifact** (N. Virginia, global)
 
 ## 2026-12-11
 
@@ -92,10 +96,6 @@ _Last checked: 2026-12-11 UTC_
 
 - Removed service **AWS DeepRacer**
 
-## 2026-11-27
-
-- Added **AWS MCP Server** in Canada-Central
-
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
 ## Files
@@ -133,21 +133,21 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | eu-west-1 | Ireland | 229 |
 | eu-west-2 | London | 209 |
 | eu-west-3 | Paris | 171 |
-| global | global | 25 |
+| global | global | 26 |
 | il-central-1 | Tel Aviv | 135 |
 | me-central-1 | UAE | 130 |
 | me-south-1 | Bahrain | 145 |
 | mx-central-1 | Mexico-Central | 108 |
 | sa-east-1 | Sao Paulo | 170 |
 | sa-west-1 | Chile | 66 |
-| us-east-1 | N. Virginia | 238 |
+| us-east-1 | N. Virginia | 239 |
 | us-east-2 | Ohio | 206 |
 | us-gov-east-1 | US-East | 147 |
 | us-gov-west-1 | US-West | 170 |
 | us-west-1 | N. California | 161 |
 | us-west-2 | Oregon | 233 |
 
-## Services (269)
+## Services (270)
 
 | Service | Region Count |
 |---------|-------------|
@@ -167,6 +167,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS AppSync | 31 |
 | AWS Application Discovery Service | 7 |
 | AWS Application Migration Service | 36 |
+| AWS Artifact | 2 |
 | AWS Assurance  | 5 |
 | AWS Audit Manager | 12 |
 | AWS B2B Data Interchange | 9 |

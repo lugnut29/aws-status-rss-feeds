@@ -247,6 +247,10 @@
     "US-West": "https://status.aws.amazon.com/rss/mgn-us-gov-west-1.rss",
     "Zurich": "https://status.aws.amazon.com/rss/mgn-eu-central-2.rss"
   },
+  "AWS Artifact": {
+    "N. Virginia": "https://status.aws.amazon.com/rss/artifact-us-east-1.rss",
+    "global": "https://status.aws.amazon.com/rss/artifact.rss"
+  },
   "AWS Assurance ": {
     "Ireland": "https://status.aws.amazon.com/rss/assurance-eu-west-1.rss",
     "N. Virginia": "https://status.aws.amazon.com/rss/assurance-us-east-1.rss",

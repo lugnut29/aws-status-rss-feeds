@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- Added service **AWS Artifact** (N. Virginia, global)
+
 ## 2026-12-11
 
 - Added **AWS Backup** in Chile
