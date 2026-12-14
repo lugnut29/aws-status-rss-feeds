@@ -4,7 +4,7 @@ Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed 
 
 Currently tracking **5,969 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-13 UTC_
+_Last checked: 2026-12-14 UTC_
 
 ## Recent changes by AWS
 
