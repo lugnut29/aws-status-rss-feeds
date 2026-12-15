@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15
+
+- Removed **AWS Artifact** from N. Virginia
+
 ## 2026-12-12
 
 - Added service **AWS Artifact** (N. Virginia, global)

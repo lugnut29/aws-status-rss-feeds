@@ -2,11 +2,15 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,969 feeds** across **270 services** and **38 regions**.
+Currently tracking **5,968 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-14 UTC_
+_Last checked: 2026-12-15 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-15
+
+- Removed **AWS Artifact** from N. Virginia
 
 ## 2026-12-12
 
@@ -92,10 +96,6 @@ _Last checked: 2026-12-14 UTC_
 - Added service **AWS Assurance ** (Ireland, N. Virginia, Oregon, Sydney, Tokyo)
 - Added service **AWS Context** (Ireland, N. Virginia, Oregon)
 
-## 2026-11-28
-
-- Removed service **AWS DeepRacer**
-
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
 ## Files
@@ -140,7 +140,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | mx-central-1 | Mexico-Central | 108 |
 | sa-east-1 | Sao Paulo | 170 |
 | sa-west-1 | Chile | 66 |
-| us-east-1 | N. Virginia | 239 |
+| us-east-1 | N. Virginia | 238 |
 | us-east-2 | Ohio | 206 |
 | us-gov-east-1 | US-East | 147 |
 | us-gov-west-1 | US-West | 170 |
@@ -167,7 +167,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS AppSync | 31 |
 | AWS Application Discovery Service | 7 |
 | AWS Application Migration Service | 36 |
-| AWS Artifact | 2 |
+| AWS Artifact | 1 |
 | AWS Assurance  | 5 |
 | AWS Audit Manager | 12 |
 | AWS B2B Data Interchange | 9 |

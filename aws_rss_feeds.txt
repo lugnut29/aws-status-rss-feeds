@@ -409,7 +409,6 @@ https://status.aws.amazon.com/rss/aps-us-east-2.rss
 https://status.aws.amazon.com/rss/aps-us-gov-east-1.rss
 https://status.aws.amazon.com/rss/aps-us-gov-west-1.rss
 https://status.aws.amazon.com/rss/aps-us-west-2.rss
-https://status.aws.amazon.com/rss/artifact-us-east-1.rss
 https://status.aws.amazon.com/rss/artifact.rss
 https://status.aws.amazon.com/rss/assurance-ap-northeast-1.rss
 https://status.aws.amazon.com/rss/assurance-ap-southeast-2.rss

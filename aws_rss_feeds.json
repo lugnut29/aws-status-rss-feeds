@@ -248,7 +248,6 @@
     "Zurich": "https://status.aws.amazon.com/rss/mgn-eu-central-2.rss"
   },
   "AWS Artifact": {
-    "N. Virginia": "https://status.aws.amazon.com/rss/artifact-us-east-1.rss",
     "global": "https://status.aws.amazon.com/rss/artifact.rss"
   },
   "AWS Assurance ": {
