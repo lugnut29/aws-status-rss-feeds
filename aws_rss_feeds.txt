@@ -4082,6 +4082,7 @@ https://status.aws.amazon.com/rss/paymentcryptography-ap-south-1.rss
 https://status.aws.amazon.com/rss/paymentcryptography-ap-south-2.rss
 https://status.aws.amazon.com/rss/paymentcryptography-ap-southeast-1.rss
 https://status.aws.amazon.com/rss/paymentcryptography-ap-southeast-2.rss
+https://status.aws.amazon.com/rss/paymentcryptography-ap-southeast-6.rss
 https://status.aws.amazon.com/rss/paymentcryptography-ca-central-1.rss
 https://status.aws.amazon.com/rss/paymentcryptography-eu-central-1.rss
 https://status.aws.amazon.com/rss/paymentcryptography-eu-west-1.rss

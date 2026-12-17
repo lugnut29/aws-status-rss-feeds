@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17
+
+- Added **AWS Payment Cryptography** in New Zealand
+
 ## 2026-12-15
 
 - Removed **AWS Artifact** from N. Virginia

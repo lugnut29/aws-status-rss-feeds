@@ -2,11 +2,15 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,968 feeds** across **270 services** and **38 regions**.
+Currently tracking **5,969 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-16 UTC_
+_Last checked: 2026-12-17 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-17
+
+- Added **AWS Payment Cryptography** in New Zealand
 
 ## 2026-12-15
 
@@ -89,13 +93,6 @@ _Last checked: 2026-12-16 UTC_
 - Added **VM Import/Export** in Chile
 - Removed service **Amazon Lookout for Equipment**
 
-## 2026-12-01
-
-- Added service **AWS Amplify Gen 3** (Ireland, London, Mumbai, N. Virginia, Ohio, Oregon, Stockholm, Sydney, Tokyo)
-- Added service **AWS App Monetization** (Ohio)
-- Added service **AWS Assurance ** (Ireland, N. Virginia, Oregon, Sydney, Tokyo)
-- Added service **AWS Context** (Ireland, N. Virginia, Oregon)
-
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
 ## Files
@@ -121,7 +118,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | ap-southeast-3 | Jakarta | 130 |
 | ap-southeast-4 | Melbourne | 123 |
 | ap-southeast-5 | Malaysia | 130 |
-| ap-southeast-6 | New Zealand | 107 |
+| ap-southeast-6 | New Zealand | 108 |
 | ap-southeast-7 | Thailand | 112 |
 | ca-central-1 | Canada-Central | 195 |
 | ca-west-1 | Calgary | 117 |
@@ -252,7 +249,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Outposts | 28 |
 | AWS Parallel Computing Service | 26 |
 | AWS Partner Central | 3 |
-| AWS Payment Cryptography | 16 |
+| AWS Payment Cryptography | 17 |
 | AWS Price List Service | 3 |
 | AWS Private CA Connector for Active Directory | 34 |
 | AWS Private CA Connector for SCEP | 34 |
