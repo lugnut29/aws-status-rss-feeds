@@ -2,11 +2,16 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,969 feeds** across **270 services** and **38 regions**.
+Currently tracking **5,971 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-17 UTC_
+_Last checked: 2026-12-18 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-18
+
+- Added **Amazon Managed Workflows for Apache Airflow** in US-East
+- Added **Amazon Managed Workflows for Apache Airflow** in US-West
 
 ## 2026-12-17
 
@@ -40,58 +45,6 @@ _Last checked: 2026-12-17 UTC_
 - Added **Amazon EventBridge Scheduler** in Chile
 - Added **Amazon Virtual Private Cloud** in Chile
 - Added **EC2 Serial Console** in Chile
-
-## 2026-12-10
-
-- Added **AWS AppConfig** in Chile
-- Added **AWS Batch** in Chile
-- Added **AWS Certificate Manager** in Chile
-- Added **AWS Cloud Map** in Chile
-- Added **AWS CloudFormation** in Chile
-- Added **AWS CloudTrail** in Chile
-- Added **AWS Config** in Chile
-- Added **AWS DataSync** in Chile
-- Added **AWS Database Migration Service** in Chile
-- Added **AWS Direct Connect** in Chile
-- Added **AWS Fargate** in Chile
-- Added **AWS Key Management Service** in Chile
-- Added **AWS Lambda** in Chile
-- Added **AWS Private Certificate Authority** in Chile
-- Added **AWS Resource Access Manager** in Chile
-- Added **AWS Secrets Manager** in Chile
-- Added **AWS Service Quotas** in Chile
-- Added **AWS Sign-In** in Chile
-- Added **AWS Site-to-Site VPN** in Chile
-- Added **AWS Step Functions** in Chile
-- Added **AWS Systems Manager** in Chile
-- Added **AWS Transit Gateway** in Chile
-- Added **AWS X-Ray** in Chile
-- Added **Amazon API Gateway** in Chile
-- Added **Amazon CloudWatch** in Chile
-- Added **Amazon DynamoDB** in Chile
-- Added **Amazon ElastiCache** in Chile
-- Added **Amazon Elastic Compute Cloud** in Chile
-- Added **Amazon Elastic Container Registry** in Chile
-- Added **Amazon Elastic Container Service** in Chile
-- Added **Amazon Elastic Kubernetes Service** in Chile
-- Added **Amazon Elastic Load Balancing** in Chile
-- Added **Amazon Elastic MapReduce** in Chile
-- Added **Amazon EventBridge** in Chile
-- Added **Amazon Kinesis Data Streams** in Chile
-- Added **Amazon OpenSearch Service** in Chile
-- Added **Amazon Redshift** in Chile
-- Added **Amazon Relational Database Service** in Chile
-- Added **Amazon Route 53 Private DNS** in Chile
-- Added **Amazon Route 53 Resolver** in Chile
-- Added **Amazon Simple Notification Service** in Chile
-- Added **Amazon Simple Queue Service** in Chile
-- Added **Amazon Simple Storage Service** in Chile
-- Added **Amazon Simple Workflow Service** in Chile
-- Added **Auto Scaling** in Chile
-- Added **EC2 Image Builder** in Chile
-- Added **Multiple services** in Chile
-- Added **VM Import/Export** in Chile
-- Removed service **Amazon Lookout for Equipment**
 
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
@@ -139,8 +92,8 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | sa-west-1 | Chile | 66 |
 | us-east-1 | N. Virginia | 238 |
 | us-east-2 | Ohio | 206 |
-| us-gov-east-1 | US-East | 147 |
-| us-gov-west-1 | US-West | 170 |
+| us-gov-east-1 | US-East | 148 |
+| us-gov-west-1 | US-West | 171 |
 | us-west-1 | N. California | 161 |
 | us-west-2 | Oregon | 233 |
 
@@ -364,7 +317,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | Amazon Managed Service for Apache Flink | 36 |
 | Amazon Managed Service for Prometheus | 11 |
 | Amazon Managed Streaming for Apache Kafka | 36 |
-| Amazon Managed Workflows for Apache Airflow | 32 |
+| Amazon Managed Workflows for Apache Airflow | 34 |
 | Amazon MemoryDB for Redis | 21 |
 | Amazon Monitron | 3 |
 | Amazon Neptune | 31 |

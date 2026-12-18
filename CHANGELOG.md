@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18
+
+- Added **Amazon Managed Workflows for Apache Airflow** in US-East
+- Added **Amazon Managed Workflows for Apache Airflow** in US-West
+
 ## 2026-12-17
 
 - Added **AWS Payment Cryptography** in New Zealand
