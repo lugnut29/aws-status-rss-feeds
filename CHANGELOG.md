@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22
+
+- Added **AWS IAM Identity Center** in Chile
+
 ## 2026-12-18
 
 - Added **Amazon Managed Workflows for Apache Airflow** in US-East

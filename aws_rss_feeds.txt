@@ -3016,6 +3016,7 @@ https://status.aws.amazon.com/rss/iamidentitycenter-me-central-1.rss
 https://status.aws.amazon.com/rss/iamidentitycenter-me-south-1.rss
 https://status.aws.amazon.com/rss/iamidentitycenter-mx-central-1.rss
 https://status.aws.amazon.com/rss/iamidentitycenter-sa-east-1.rss
+https://status.aws.amazon.com/rss/iamidentitycenter-sa-west-1.rss
 https://status.aws.amazon.com/rss/iamidentitycenter-us-east-1.rss
 https://status.aws.amazon.com/rss/iamidentitycenter-us-east-2.rss
 https://status.aws.amazon.com/rss/iamidentitycenter-us-gov-east-1.rss

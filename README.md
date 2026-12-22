@@ -2,11 +2,15 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,971 feeds** across **270 services** and **38 regions**.
+Currently tracking **5,972 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-21 UTC_
+_Last checked: 2026-12-22 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-22
+
+- Added **AWS IAM Identity Center** in Chile
 
 ## 2026-12-18
 
@@ -24,27 +28,6 @@ _Last checked: 2026-12-21 UTC_
 ## 2026-12-12
 
 - Added service **AWS Artifact** (N. Virginia, global)
-
-## 2026-12-11
-
-- Added **AWS Backup** in Chile
-- Added **AWS CodeDeploy** in Chile
-- Added **AWS Elastic Disaster Recovery** in Chile
-- Added **AWS Internet Connectivity** in Chile
-- Added **AWS NAT Gateway** in Chile
-- Added **AWS Resource Explorer** in Chile
-- Added **AWS Resource Groups** in Chile
-- Added **AWS Resource Groups Tagging API** in Chile
-- Added **AWS Security Token Service** in Chile
-- Added **AWS Storage Gateway** in Chile
-- Added **AWS VPCE PrivateLink** in Chile
-- Added **Amazon CloudWatch Synthetics** in Chile
-- Added **Amazon Data Lifecycle Manager** in Chile
-- Added **Amazon EC2 Instance Connect** in Chile
-- Added **Amazon Elastic File System** in Chile
-- Added **Amazon EventBridge Scheduler** in Chile
-- Added **Amazon Virtual Private Cloud** in Chile
-- Added **EC2 Serial Console** in Chile
 
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
@@ -89,7 +72,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | me-south-1 | Bahrain | 145 |
 | mx-central-1 | Mexico-Central | 108 |
 | sa-east-1 | Sao Paulo | 170 |
-| sa-west-1 | Chile | 66 |
+| sa-west-1 | Chile | 67 |
 | us-east-1 | N. Virginia | 238 |
 | us-east-2 | Ohio | 206 |
 | us-gov-east-1 | US-East | 148 |
@@ -171,7 +154,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS HealthImaging | 5 |
 | AWS HealthLake | 8 |
 | AWS HealthOmics | 10 |
-| AWS IAM Identity Center | 36 |
+| AWS IAM Identity Center | 37 |
 | AWS Identity and Access Management | 3 |
 | AWS Identity and Access Management Roles Anywhere | 36 |
 | AWS Import/Export | 3 |
