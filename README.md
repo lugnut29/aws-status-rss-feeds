@@ -2,11 +2,22 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,972 feeds** across **270 services** and **38 regions**.
+Currently tracking **5,980 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-23 UTC_
+_Last checked: 2026-12-24 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-24
+
+- Added **AWS Agent Registry** in Mumbai
+- Added **AWS Agent Registry** in Sao Paulo
+- Added **AWS Agent Registry** in Seoul
+- Added **AWS Agent Registry** in Singapore
+- Added **AWS Agent Registry** in Stockholm
+- Added **AWS Security Agent** in Mumbai
+- Added **AWS Security Agent** in Sao Paulo
+- Added **AWS Security Agent** in Singapore
 
 ## 2026-12-22
 
@@ -25,10 +36,6 @@ _Last checked: 2026-12-23 UTC_
 
 - Removed **AWS Artifact** from N. Virginia
 
-## 2026-12-12
-
-- Added service **AWS Artifact** (N. Virginia, global)
-
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
 ## Files
@@ -45,11 +52,11 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | ap-east-1 | Hong Kong | 148 |
 | ap-east-2 | Taipei | 103 |
 | ap-northeast-1 | Tokyo | 217 |
-| ap-northeast-2 | Seoul | 190 |
+| ap-northeast-2 | Seoul | 191 |
 | ap-northeast-3 | Osaka | 139 |
-| ap-south-1 | Mumbai | 191 |
+| ap-south-1 | Mumbai | 193 |
 | ap-south-2 | Hyderabad | 130 |
-| ap-southeast-1 | Singapore | 209 |
+| ap-southeast-1 | Singapore | 211 |
 | ap-southeast-2 | Sydney | 221 |
 | ap-southeast-3 | Jakarta | 130 |
 | ap-southeast-4 | Melbourne | 123 |
@@ -60,7 +67,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | ca-west-1 | Calgary | 117 |
 | eu-central-1 | Frankfurt | 216 |
 | eu-central-2 | Zurich | 132 |
-| eu-north-1 | Stockholm | 174 |
+| eu-north-1 | Stockholm | 175 |
 | eu-south-1 | Milan | 146 |
 | eu-south-2 | Spain | 145 |
 | eu-west-1 | Ireland | 229 |
@@ -71,7 +78,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | me-central-1 | UAE | 130 |
 | me-south-1 | Bahrain | 145 |
 | mx-central-1 | Mexico-Central | 108 |
-| sa-east-1 | Sao Paulo | 170 |
+| sa-east-1 | Sao Paulo | 172 |
 | sa-west-1 | Chile | 67 |
 | us-east-1 | N. Virginia | 238 |
 | us-east-2 | Ohio | 206 |
@@ -87,7 +94,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Abuse Signal API | 3 |
 | AWS Account Management | 1 |
 | AWS Activate Console | 1 |
-| AWS Agent Registry | 10 |
+| AWS Agent Registry | 15 |
 | AWS Amplify | 20 |
 | AWS Amplify Admin | 19 |
 | AWS Amplify Gen 3 | 9 |
@@ -199,7 +206,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS Resource Groups | 37 |
 | AWS Resource Groups Tagging API | 37 |
 | AWS Secrets Manager | 37 |
-| AWS Security Agent | 12 |
+| AWS Security Agent | 15 |
 | AWS Security Hub | 36 |
 | AWS Security Incident Response | 25 |
 | AWS Security Token Service | 37 |

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-24
+
+- Added **AWS Agent Registry** in Mumbai
+- Added **AWS Agent Registry** in Sao Paulo
+- Added **AWS Agent Registry** in Seoul
+- Added **AWS Agent Registry** in Singapore
+- Added **AWS Agent Registry** in Stockholm
+- Added **AWS Security Agent** in Mumbai
+- Added **AWS Security Agent** in Sao Paulo
+- Added **AWS Security Agent** in Singapore
+
 ## 2026-12-22
 
 - Added **AWS IAM Identity Center** in Chile
