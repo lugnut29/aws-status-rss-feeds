@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29
+
+- Added **AWS Artifact** in US-East
+- Added **AWS Artifact** in US-West
+
 ## 2026-12-24
 
 - Added **AWS Agent Registry** in Mumbai

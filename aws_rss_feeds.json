@@ -253,6 +253,8 @@
     "Zurich": "https://status.aws.amazon.com/rss/mgn-eu-central-2.rss"
   },
   "AWS Artifact": {
+    "US-East": "https://status.aws.amazon.com/rss/artifact-us-gov-east-1.rss",
+    "US-West": "https://status.aws.amazon.com/rss/artifact-us-gov-west-1.rss",
     "global": "https://status.aws.amazon.com/rss/artifact.rss"
   },
   "AWS Assurance ": {
