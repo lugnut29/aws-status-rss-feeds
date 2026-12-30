@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30
+
+- Removed **AWS Artifact** from US-East
+- Removed **AWS Artifact** from US-West
+
 ## 2026-12-29
 
 - Added **AWS Artifact** in US-East

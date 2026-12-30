@@ -2,11 +2,16 @@
 
 Auto-updated list of every AWS Service Health Dashboard RSS feed URL, refreshed daily via GitHub Actions.
 
-Currently tracking **5,982 feeds** across **270 services** and **38 regions**.
+Currently tracking **5,980 feeds** across **270 services** and **38 regions**.
 
-_Last checked: 2026-12-29 UTC_
+_Last checked: 2026-12-30 UTC_
 
 ## Recent changes by AWS
+
+## 2026-12-30
+
+- Removed **AWS Artifact** from US-East
+- Removed **AWS Artifact** from US-West
 
 ## 2026-12-29
 
@@ -32,10 +37,6 @@ _Last checked: 2026-12-29 UTC_
 
 - Added **Amazon Managed Workflows for Apache Airflow** in US-East
 - Added **Amazon Managed Workflows for Apache Airflow** in US-West
-
-## 2026-12-17
-
-- Added **AWS Payment Cryptography** in New Zealand
 
 _Full history in [CHANGELOG.md](CHANGELOG.md)_
 
@@ -83,8 +84,8 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | sa-west-1 | Chile | 67 |
 | us-east-1 | N. Virginia | 238 |
 | us-east-2 | Ohio | 206 |
-| us-gov-east-1 | US-East | 149 |
-| us-gov-west-1 | US-West | 172 |
+| us-gov-east-1 | US-East | 148 |
+| us-gov-west-1 | US-West | 171 |
 | us-west-1 | N. California | 161 |
 | us-west-2 | Oregon | 233 |
 
@@ -108,7 +109,7 @@ _Full history in [CHANGELOG.md](CHANGELOG.md)_
 | AWS AppSync | 31 |
 | AWS Application Discovery Service | 7 |
 | AWS Application Migration Service | 36 |
-| AWS Artifact | 3 |
+| AWS Artifact | 1 |
 | AWS Assurance  | 5 |
 | AWS Audit Manager | 12 |
 | AWS B2B Data Interchange | 9 |
